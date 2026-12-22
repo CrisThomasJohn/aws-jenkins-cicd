@@ -1,0 +1,10 @@
+
+{
+  "name": "aws-jenkins-cicd",
+  "version": "1.0.0",
+  "description": "AWS CI/CD project using Jenkins, SonarQube and Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
